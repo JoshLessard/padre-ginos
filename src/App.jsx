@@ -1,27 +1,16 @@
+import { StrictMode } from "react";
 import React from "react";
 import { createRoot } from "react-dom/client";
-import Pizza from "./Pizza";
+import Order from "./Order";
 
 const App = () => {
   return (
-    <div>
-      <h1>Padre Gino's - Order Now</h1>
-      <Pizza
-        name="Pepperoni"
-        description="Pepperoni and cheese"
-        image={"/public/pizzas/pepperoni.webp"}
-      />
-      <Pizza
-        name="Hawaiian"
-        description="Ham, pineapple, and cheese"
-        image={"/public/pizzas/hawaiian.webp"}
-      />
-      <Pizza
-        name="Americano"
-        description="French fries, hot dogs, and cheese"
-        image={"/public/pizzas/big_meat.webp"}
-      />
-    </div>
+    <StrictMode>
+      <div>
+        <h1>Padre Gino's - Order Now</h1>
+        <Order />
+      </div>
+    </StrictMode>
   );
 };
 
